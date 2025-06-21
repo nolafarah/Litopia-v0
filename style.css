@@ -167,15 +167,41 @@ section .container {
   grid-column: 1 / -1;
   margin: 8px 0 10px;
 }
+.footer {
+    background-color: #D8E0FF;
+    padding: 30px 50px;
+}
 .footer-brand h2 {
   color: #445fc2;
   font-size: 24px;
+  margin: 12px 0 5px;
 }
-.footer-link h5 {
-  font-weight: bold;
-  font-size: 16px;
+.footer .row {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
 }
-.footer-link p {
+.footer-item h5 {
+  font-size: 18px;
+  font-weight: 600;
+}
+.footer-item p {
+  margin: 8px 0 8px;
+}
+.footer-item p > a{
   font-size: 16px;
+  text-decoration: none;
+  color: #000;
+}
+.copyright {
+  font-size: 16px;
+  text-align: center;
+  margin-top: 30px;
+}
+.copyright hr {
+  margin-bottom: 20px;
+}
+#link {
   text-decoration: none;
 }
