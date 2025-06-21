@@ -26,7 +26,7 @@ function validateFormData(data) {
     if (
         data !== null && 
         isNumber(data.zipCode) && 
-        checkboxIsChecked && 
+        checkboxIsChecked() && 
         data.name !== '' && 
         data.city !== '' && 
         data.email !== '') {
@@ -37,3 +37,19 @@ function validateFormData(data) {
         return false;
     }
 }
+
+function submit() {
+    event.preventDefault();
+
+    const data = handleGetFormData();
+    const warning = document.getElementById("warning");
+
+    if (!validateFormData(data)) {
+        warning.innerText = "Periksa form anda sekali lagi";
+    } 
+    else {
+        warning.innerText = "";
+    }
+}
+
+document.getElementById("submit-form").addEventListener("submit", submit);
