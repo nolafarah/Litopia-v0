@@ -12,7 +12,7 @@ nav {
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
 }
 nav h1 {
-  color: #364a99;
+  color: #445fc2;
 }
 nav ul {
   list-style: none;
@@ -23,12 +23,13 @@ nav ul {
   text-decoration: none;
   border: 1px solid #8a95c0;
   border-radius: 5px;
-  color: #364a99;
+  color: #445fc2;
   padding: 10px 15px;
   font-weight: 500;
 }
 .btn-outline:hover {
-  border: 1px solid #445fc2;
+  border: 1px solid #364a99;
+  color: #364a99;
 }
 .btn-fill {
   text-decoration: none;
@@ -38,7 +39,7 @@ nav ul {
   border-radius: 5px;
 }
 .btn-fill:hover {
-  background-color: #00416a;
+  background-color: #364a99;
 }
 .hero-section {
   text-align: center;
@@ -117,7 +118,22 @@ section .container {
     order: 1;
   }
 }
-.footer-brand h4 {
+.section-text {
+  order: 2;
+  flex: 1;
+  text-align: justify;
+}
+.section-text p {
+  margin: 20px 0 40px;
+  line-height: 1.5;
+}
+.section-img {
+  order: 1;
+  flex: 1;
+  text-align: center;
+  border-radius: 5px;
+}
+.footer-brand h2 {
   color: #445fc2;
   font-size: 24px;
 }
