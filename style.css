@@ -25,7 +25,7 @@ nav ul {
   border-radius: 5px;
   color: #445fc2;
   padding: 10px 15px;
-  font-weight: 500;
+  font-size: 16px;
 }
 .btn-outline:hover {
   border: 1px solid #364a99;
@@ -37,6 +37,8 @@ nav ul {
   background-color: #445fc2;
   color: #fff;
   border-radius: 5px;
+  border: none;
+  font-size: 16px;
 }
 .btn-fill:hover {
   background-color: #364a99;
@@ -132,6 +134,38 @@ section .container {
   flex: 1;
   text-align: center;
   border-radius: 5px;
+}
+.form-wrapper {
+  max-width: 100%;
+  width: auto;
+  margin: 80px auto;
+  padding: 50px;
+  background-color: #F6F6F6;
+  border: none;
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+.form-wrapper h1 {
+  margin: 10px 0 30px;
+  text-align: center;
+}
+.form-group {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 10px;
+  align-items: center;
+}
+.form-control {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+#status {
+  grid-column: 1;
+}
+.form-control, .btn-fill {
+  grid-column: 1 / -1;
+  margin: 8px 0 10px;
 }
 .footer-brand h2 {
   color: #445fc2;
